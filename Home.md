@@ -1,3 +1,3 @@
 Welcome to the King Kernel wiki! The main goal of King Kernel is to maximize battery life and minimize lag. It has been undervolted using InsanelyCool's frequency tables and it is hardcapped to max out at 1.3 GHz, a slight overclock from the stock 1.2 GHz.
 
-King Kernel has been built using Samsung's source code for the SPH-L300, found at <opensource.samsung.com>. It was built for the Virgin Mobile variant (goghvmu) and **will not** work on the Sprint variant (goghspr). If you would like the Sprint version, just ask very nicely and I will make one when I get around to it. 
+King Kernel has been built using Samsung's source code for the SPH-L300, found at <http://opensource.samsung.com>. It was built for the Virgin Mobile variant (goghvmu) and **will not** work on the Sprint variant (goghspr). If you would like the Sprint version, just ask very nicely and I will make one when I get around to it. 
