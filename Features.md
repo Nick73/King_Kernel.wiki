@@ -4,4 +4,6 @@ There are a few unique features that King Kernel possesses. First off, the *Inte
 
 Another feature is the added *SIO+* scheduler. *SIO* stands for **Simple I/O**. *Noop* is a passive scheduler, while *deadline* is way too aggressive for this kernel. This is where *SIO* comes in handy. It is in between the two. It is not too passive or aggressive. *SIO* is *simply* balanced.
 
+Though it is a work-in-progress, King Kernel has SELinux support and *is activated*, along with AppArmor. All features are still trying to be unlocked, so users can experience the security and full features of TWRP 2.8.3.0 recovery.
+
 The stock kernel for the Samsung Galaxy Victory is at version 3.0.31. To further improve it, King Kernel has been updated to 3.0.40. The updates from 3.0.34 to 3.0.37 have been cherrypicked from [android_kernel_samsung_gogh] (https://github.com/Nick73/android_kernel_samsung_gogh) since they have been proven to work. These upgrades provide patches and fixes that contribute to performance and other improvements. It has been patched using the official Linux kernel patches from <http://kernel.org>. 
